@@ -5,8 +5,9 @@
 
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add Unit Testing
 - [ ] [#110](/neveldo/jQuery-Mapael/issues/110) Second point: allow setting some range to display
-- [ ] [#37](/neveldo/jQuery-Mapael/issues/37) Implements Mercator projection
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots
+- [ ] [#37](/neveldo/jQuery-Mapael/issues/37) Implements Mercator projection
+- [ ] ... Maybe think of something to allow multiple projection? An optional library? 
 
 ## Working on it
 - [ ] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture **@Indigo744**

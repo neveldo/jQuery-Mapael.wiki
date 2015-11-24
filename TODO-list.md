@@ -3,6 +3,7 @@
 
 *Please notify the mapael team when working on something*
 
+- [ ] [#136](/neveldo/jQuery-Mapael/issues/136) Bugfix : areas not displayed after "update" event
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add Unit Testing
 - [ ] [#110](/neveldo/jQuery-Mapael/issues/110) Second point: allow setting some range to display
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots

@@ -16,5 +16,5 @@
 - [ ] [#135](/neveldo/jQuery-Mapael/issues/135) Investigate SVG issue with `display:none` while loading a map **@Indigo744**
 
 ## Closed points
-- [x] [#110](/neveldo/jQuery-Mapael/issues/110) First point: enhance setLegendElemsState **@Indigo744**
-- [x] [#105](/neveldo/jQuery-Mapael/issues/105) Clean the update event signature **@Indigo744**
+- [x] [#110](/neveldo/jQuery-Mapael/issues/110) First point: enhance setLegendElemsState
+- [x] [#105](/neveldo/jQuery-Mapael/issues/105) Clean the update event signature

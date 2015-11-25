@@ -14,8 +14,8 @@
 - [ ] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture **@Indigo744**
 - [ ] [#118](/neveldo/jQuery-Mapael/issues/118) Resolve leaking problems **@Indigo744**
 - [ ] [#135](/neveldo/jQuery-Mapael/issues/135) Investigate SVG issue with `display:none` while loading a map **@Indigo744**
-- [ ] [#136](/neveldo/jQuery-Mapael/issues/136) Bugfix : areas not displayed after "update" event **@Indigo744**
 
 ## Closed points
 - [x] [#110](/neveldo/jQuery-Mapael/issues/110) First point: enhance setLegendElemsState
 - [x] [#105](/neveldo/jQuery-Mapael/issues/105) Clean the update event signature
+- [x] [#136](/neveldo/jQuery-Mapael/issues/136) Bugfix : areas not displayed after "update" event

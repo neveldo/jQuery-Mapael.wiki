@@ -3,7 +3,6 @@
 
 *Please notify the mapael team when working on something*
 
-- [ ] [#144](/neveldo/jQuery-Mapael/issues/144) Namespace all mapael events
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add Unit Testing
 - [ ] [#110](/neveldo/jQuery-Mapael/issues/110) Second point: allow setting some range to display
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots
@@ -12,6 +11,7 @@
 - [ ] [DOC](/neveldo/mapael-documentation) Update documentation for next mapael version
 
 ## Working on it
+- [ ] [#144](/neveldo/jQuery-Mapael/issues/144) Namespace all mapael events **@Indigo744**
 - [ ] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture **@Indigo744**
 - [ ] [#118](/neveldo/jQuery-Mapael/issues/118) Resolve leaking problems **@Indigo744**
 - [ ] [#135](/neveldo/jQuery-Mapael/issues/135) Investigate SVG issue with `display:none` while loading a map **@Indigo744**

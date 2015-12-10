@@ -3,6 +3,7 @@
 
 *Please notify the mapael team when working on something*
 
+- [ ] [#163](/neveldo/jQuery-Mapael/issues/163) Fix Bug: on resize, plot legend isn't updated
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add Unit Testing
 - [ ] [#110](/neveldo/jQuery-Mapael/issues/110) Second point: allow setting some range to display
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots

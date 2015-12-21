@@ -7,11 +7,11 @@
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots
 - [ ] Think of something to allow multiple projection? An optional library? See [proj4js](http://proj4js.org).
 - [ ] [DOC](/neveldo/mapael-documentation) Update documentation for next mapael version
-- [ ] [#160](/neveldo/jQuery-Mapael/issues/160) Add example with map coordinate computation from mouse coordinate
 - [ ] Add example with loading data from JSON
 
 ## Working on it
-- [ ] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture **@Indigo744**
+- [ ] [#160](/neveldo/jQuery-Mapael/issues/160) Add example with map coordinate computation from mouse coordinate **@Indigo744**
+- [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add test coverage **@Neveldo**
 
 ## Closed points
 - [x] [#144](/neveldo/jQuery-Mapael/issues/144) Namespace all mapael events
@@ -25,3 +25,4 @@
 - [x] [#37](/neveldo/jQuery-Mapael/issues/37) Implements Mercator projection
 - [x] [#166](/neveldo/jQuery-Mapael/issues/166) Feature: add a "Zoom reset" button
 - [x] [#160](/neveldo/jQuery-Mapael/issues/160) Factorize mousewheel transform coordinate function and expose it to user
+- [x] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture 

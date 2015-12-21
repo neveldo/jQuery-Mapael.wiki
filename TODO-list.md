@@ -8,6 +8,7 @@
 - [ ] Think of something to allow multiple projection? An optional library? See [proj4js](http://proj4js.org).
 - [ ] [DOC](/neveldo/mapael-documentation) Update documentation for next mapael version
 - [ ] [#160](/neveldo/jQuery-Mapael/issues/160) Add example with map coordinate computation from mouse coordinate
+- [ ] Add example with loading data from JSON
 
 ## Working on it
 - [ ] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture **@Indigo744**

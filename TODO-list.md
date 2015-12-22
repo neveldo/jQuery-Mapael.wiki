@@ -10,7 +10,6 @@
 - [ ] Add example with loading data from JSON
 
 ## Working on it
-- [ ] [#160](/neveldo/jQuery-Mapael/issues/160) Add example with map coordinate computation from mouse coordinate **@Indigo744**
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add test coverage **@Neveldo**
 
 ## Closed points
@@ -26,3 +25,4 @@
 - [x] [#166](/neveldo/jQuery-Mapael/issues/166) Feature: add a "Zoom reset" button
 - [x] [#160](/neveldo/jQuery-Mapael/issues/160) Factorize mousewheel transform coordinate function and expose it to user
 - [x] [#117](/neveldo/jQuery-Mapael/issues/117) New plugin architecture 
+- [x] [#160](/neveldo/jQuery-Mapael/issues/160) Add example with map coordinate computation from mouse coordinate

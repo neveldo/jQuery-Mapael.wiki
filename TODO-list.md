@@ -5,6 +5,8 @@
 
 - [ ] [#189](/neveldo/jQuery-Mapael/issues/189) Add 'fixed' option for tooltip
 - [ ] [#134](/neveldo/jQuery-Mapael/issues/134) Add Unit Testing
+- [ ] [#179](/neveldo/jQuery-Mapael/issues/179) Callbacks should be called after all animation are done
+- [ ] [#179](/neveldo/jQuery-Mapael/issues/179) Add afterZoom callback
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots
 - [ ] Think of something to allow multiple projection? An optional library? See [proj4js](http://proj4js.org).
 - [ ] [DOC](/neveldo/mapael-documentation) Update documentation for next mapael version

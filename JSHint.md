@@ -25,11 +25,6 @@ More explanation on options can be found here: [http://jshint.com/docs/options](
 * **nocomma : `true`**  _prohibits the use of the comma operator_
 * **nonew : `true`**    _prohibits the use of constructor functions for side-effects_
 
-### Relaxing options
-
-* **laxcomma: `true`**  _allow unsafe line breakings_
-* **laxbreak: `true`**  _allow comma-first coding style_
-
 ### Globals defined (to avoid undefined error message)
 * **define: `true`**    _for AMD_
 * **require: `true`**   _for CommonJS_

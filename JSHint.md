@@ -18,15 +18,17 @@ More explanation on options can be found here: [http://jshint.com/docs/options](
 * **latedef: `true`**   _Require variables/functions to be defined before being used_
 * **noarg: `true`**     _Prohibit use of `arguments.caller` and `arguments.callee`_
 
-* **laxcomma: `true`**  _allow unsafe line breakings_
-* **laxbreak: `true`**  _allow comma-first coding style_
-
 * **eqeqeq: `true`**    _enforce strict equality (`===` and `!==`)_
 
 * **forin: `true`**     _requires all for in loops to filter object's items_
 * **freeze : `true`**   _prohibits overwriting prototypes of native objects_
 * **nocomma : `true`**  _prohibits the use of the comma operator_
 * **nonew : `true`**    _prohibits the use of constructor functions for side-effects_
+
+### Relaxing options
+
+* **laxcomma: `true`**  _allow unsafe line breakings_
+* **laxbreak: `true`**  _allow comma-first coding style_
 
 ### Globals defined (to avoid undefined error message)
 * **define: `true`**    _for AMD_

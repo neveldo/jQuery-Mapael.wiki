@@ -8,8 +8,8 @@
 - [ ] [#179](/neveldo/jQuery-Mapael/issues/179) Callbacks should be called after all animation are done
 - [ ] [#40](/neveldo/jQuery-Mapael/issues/40) Implements multiple selection of plots
 - [ ] Think of something to allow multiple projection? An optional library? See [proj4js](http://proj4js.org).
-- [ ] [DOC](/neveldo/mapael-documentation) Update documentation for next mapael version
-- [ ] Add example with loading data from JSON
+- [ ] [#253](/neveldo/jQuery-Mapael/issues/253)[#256](/neveldo/jQuery-Mapael/issues/253) [ZOOM] Scale down plots/texts when zooming
+- [ ] [#261](/neveldo/jQuery-Mapael/issues/261) [ZOOM] Rework animation for better performance?
 
 ## Working on it
 
